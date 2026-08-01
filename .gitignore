@@ -1,0 +1,12 @@
+# Source image dump (assets already copied)
+vaccari-italaian-resturant-/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Netlify
+.netlify/
